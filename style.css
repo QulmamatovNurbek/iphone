@@ -1,0 +1,99 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    background-color: #ccc;
+}
+
+.phone{
+    width: 304px;
+    height: 605px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: orangered;
+    border-radius: 35px;
+}
+
+.phone-orqa{
+    width: 278px;
+    height: 418px;
+    margin-top: 166px;
+    background-color: rgb(254, 114, 59);
+    border-radius: 35px;
+}
+
+.kamera {
+    width: 278px;
+    height: 150px;
+    background-color: rgb(217, 72, 19);
+    border-radius: 30px;
+    position: absolute;
+    bottom: 508px;
+}
+
+.img1{
+    width: 175px;
+    position: relative;
+    bottom: 23px;
+    right: 45px;
+}
+
+.img2{
+    width: 175px;
+    position: relative;
+    bottom: 92px;
+    right: 45px;
+}
+
+.img3{
+    width: 175px;
+    position: relative;
+    bottom: 260px;
+    left: 18.8px;
+}
+
+.camera-nuqta{
+    width: 29px;
+    height: 29px;
+    background-color: black;
+    border-radius: 50%;
+    position: relative;
+    left: 227px;
+    bottom: 309px;
+}
+
+.camera-nuqtacha{
+    width: 29px;
+    height: 29px;
+    background-color: white;
+    border-radius: 50%;
+    position: relative;
+    left: 227px;
+    bottom: 413px;
+}
+
+.camera-nuqtachacha{
+    width: 5px;
+    height: 5px;
+    background-color: black;
+    border-radius: 50%;
+    position: relative;
+    left: 238px;
+    bottom: 392px;
+}
+
+.icon{
+    width: 81px;
+    position: relative;
+    left: 94px;
+    top: 157px;
+    opacity: 0.1;
+}
